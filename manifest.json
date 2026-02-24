@@ -1,0 +1,63 @@
+{
+  "name": "Smart Calculator Pro",
+  "short_name": "Calculator",
+  "description": "Advanced calculator with image recognition and AI-powered extraction",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#000000",
+  "theme_color": "#3b82f6",
+  "categories": ["productivity", "utilities"],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%23000' width='192' height='192'/><text x='96' y='96' font-size='80' fill='%233b82f6' text-anchor='middle' dominant-baseline='central' font-family='Inter'>∑</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%23000' width='192' height='192' rx='45'/><text x='96' y='96' font-size='100' fill='%233b82f6' text-anchor='middle' dominant-baseline='central' font-family='Inter' font-weight='bold'>∑</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%23000' width='512' height='512' rx='120'/><text x='256' y='256' font-size='280' fill='%233b82f6' text-anchor='middle' dominant-baseline='central' font-family='Inter' font-weight='bold'>∑</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Manual Calculator",
+      "short_name": "Calculator",
+      "description": "Open the manual calculator",
+      "url": "/?mode=manual",
+      "icons": []
+    },
+    {
+      "name": "Image Recognition",
+      "short_name": "Scan",
+      "description": "Scan and extract calculations from images",
+      "url": "/?mode=image",
+      "icons": []
+    }
+  ],
+  "share_target": {
+    "action": "/?action=share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "files": [
+        {
+          "name": "image",
+          "accept": ["image/*"]
+        }
+      ]
+    }
+  }
+}

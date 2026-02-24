@@ -1,0 +1,7 @@
+{
+  "name": "Smart Calculator Pro",
+  "description": "A high-end mobile-first calculator that blends traditional manual input with high-speed offline number extraction from images.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
